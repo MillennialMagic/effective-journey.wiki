@@ -1,0 +1,1 @@
+![](https://slidemodel.com/templates/why-choose-us-template-slides-powerpoint/why-choose-us-slide-template-ppt-presentation/)
